@@ -13,6 +13,7 @@ This project is built using Node.js and Express.
 ## Tech Stack
 - Node.js
 - Express
+- JavaScript
 
 ## Run Project
 1. npm install
